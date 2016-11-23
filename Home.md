@@ -1,13 +1,13 @@
-### Welcome to the P2P-ClientServer wiki!
+# Welcome to the P2P-ClientServer wiki!
 
 ## Issues
-# animation: 
+### animation: 
 * separate cs and p2p params
 * slow packet speed and make them larger
 * make file bars wider or bigger
 * packet tooltip info
 
-# paper:
+### paper:
 * how was it implemented
 * manual of how to use
 * what are we trying to conceptualize
